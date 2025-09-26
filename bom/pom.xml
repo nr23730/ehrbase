@@ -66,6 +66,8 @@
         <commons-io.version>2.18.0</commons-io.version>
         <commons-lang3.version>3.17.0</commons-lang3.version>
         <flyway.version>11.1.1</flyway.version>
+        <flyway-yugabytedb.version>10.24.0</flyway-yugabytedb.version>
+        <yugabyte-jdbc.version>42.7.3-yb-4</yugabyte-jdbc.version>
         <javamelody.version>1.99.1</javamelody.version>
         <json-path.version>2.9.0</json-path.version>
         <junit.version>5.10.2</junit.version>
@@ -291,6 +293,16 @@
                 <groupId>org.flywaydb</groupId>
                 <artifactId>flyway-database-postgresql</artifactId>
                 <version>${flyway.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.yugabyte</groupId>
+                <artifactId>jdbc-yugabytedb</artifactId>
+                <version>${yugabyte-jdbc.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.flywaydb</groupId>
+                <artifactId>flyway-database-yugabytedb</artifactId>
+                <version>${flyway-yugabytedb.version}</version>
             </dependency>
             <dependency>
                 <groupId>javax.annotation</groupId>
