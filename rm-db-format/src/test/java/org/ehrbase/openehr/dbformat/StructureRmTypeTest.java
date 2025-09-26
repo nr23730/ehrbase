@@ -81,7 +81,7 @@ class StructureRmTypeTest {
     @EnumSource(StructureRmType.class)
     void structureEntry(StructureRmType type) {
         switch (type) {
-            case EVENT_CONTEXT, FEEDER_AUDIT -> assertThat(type.isStructureEntry())
+            case EVENT_CONTEXT, FEEDER_AUDIT, FEEDER_AUDIT_DETAILS -> assertThat(type.isStructureEntry())
                     .isTrue();
             default -> assertThat(type.isStructureEntry()).isEqualTo(Locatable.class.isAssignableFrom(type.type));
         }

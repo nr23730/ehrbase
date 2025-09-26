@@ -379,7 +379,7 @@ class AqlQueryFeatureCheckTest {
     @EnumSource(
             value = StructureRmType.class,
             mode = EnumSource.Mode.INCLUDE,
-            names = {"INSTRUCTION_DETAILS", "FEEDER_AUDIT_DETAILS"})
+            names = {"INSTRUCTION_DETAILS"})
     void ensureContainsRejectedNonStructureEntries(StructureRmType structureRmType) {
 
         String aql = "SELECT f FROM COMPOSITION f CONTAINS %s".formatted(structureRmType.name());

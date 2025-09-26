@@ -127,7 +127,7 @@ public enum StructureRmType {
             HISTORY,
             POINT_EVENT,
             INTERVAL_EVENT), // Locatable.feederAudit
-    FEEDER_AUDIT_DETAILS("FD", null, FeederAuditDetails.class, false, false, FEEDER_AUDIT),
+    FEEDER_AUDIT_DETAILS("FD", null, FeederAuditDetails.class, true, false, FEEDER_AUDIT),
 
     ITEM_LIST(
             "IL",
